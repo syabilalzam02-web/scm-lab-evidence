@@ -1,0 +1,3 @@
+# Code Review vs. Formal Configuration Audit
+
+A code review is an ongoing, peer-level inspection of a single proposed change—such as checking the Markdown fields and absence of secrets in Pull Request #3 before merging—to improve code quality and catch defects early. By contrast, a formal configuration audit (such as NASA's Functional Configuration Audit and Physical Configuration Audit) is a scheduled, independent verification conducted prior to a major baseline or release. While a Functional Configuration Audit verifies that the software satisfies all functional requirements, a Physical Configuration Audit confirms that the built product matches its approved technical documentation.
